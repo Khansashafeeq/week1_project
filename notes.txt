@@ -1,0 +1,25 @@
+linux commands
+cd:change directory
+cd~:go to home directory
+cd ..:go to parent directory
+pwd:print working directory
+ls:list file
+mkdir:create new directory
+touch:create a new file
+rm :remove a file
+rm -r:remove a directory
+cp:copy a file
+mv:move a file
+chmod: change file permission
+Git hub commands:
+git config --global user.name "your name":set your username
+git config --global user.email "your@email.com":set your email
+git init:initialize a new git repository
+git clone :clone a repository
+git add :add files to stagging
+git commit:commit changes
+git push :push changes to remote repository
+git pull : pull changes from remote repository
+git branch : list branches
+git checkout:switch to a branch
+git merge:merge branches
